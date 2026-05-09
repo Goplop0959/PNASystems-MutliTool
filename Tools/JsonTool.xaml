@@ -1,0 +1,22 @@
+<UserControl x:Class="PNASystems_MutliTool.Tools.JsonTool"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <StackPanel Margin="0,0,0,16">
+        <TextBlock Text="JSON Formatter / Validator" FontSize="22" FontWeight="Bold" Foreground="{StaticResource AccentRed}" Margin="0,0,0,16"/>
+
+        <TextBlock Text="Input JSON" Margin="0,0,0,4"/>
+        <TextBox x:Name="InputTextBox" Style="{StaticResource DarkTextBoxStyle}" Height="200" AcceptsReturn="True" TextWrapping="NoWrap"/>
+
+        <StackPanel Orientation="Horizontal" Margin="0,12,0,12" HorizontalAlignment="Center">
+            <Button Content="Format JSON" Style="{StaticResource PrimaryButtonStyle}" Width="120" Click="FormatButton_Click"/>
+            <Button Content="Validate JSON" Style="{StaticResource PrimaryButtonStyle}" Width="120" Margin="12,0,0,0" Click="ValidateButton_Click"/>
+            <Button Content="Minify JSON" Style="{StaticResource PrimaryButtonStyle}" Width="120" Margin="12,0,0,0" Click="MinifyButton_Click"/>
+            <Button Content="Clear" Style="{StaticResource PrimaryButtonStyle}" Width="80" Margin="12,0,0,0" Click="ClearButton_Click"/>
+        </StackPanel>
+
+        <TextBlock x:Name="StatusText" Text="" Foreground="{StaticResource SuccessBrush}" Margin="0,0,0,8"/>
+
+        <TextBlock Text="Output" Margin="0,0,0,4"/>
+        <TextBox x:Name="OutputTextBox" Style="{StaticResource DarkTextBoxStyle}" Height="200" AcceptsReturn="True" TextWrapping="NoWrap" IsReadOnly="True"/>
+    </StackPanel>
+</UserControl>

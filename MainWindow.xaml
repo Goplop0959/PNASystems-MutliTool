@@ -1,0 +1,76 @@
+﻿<Window x:Class="PNASystems_MutliTool.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="PNASystems Multi-Tool"
+        Height="768" Width="1200"
+        MinHeight="600" MinWidth="900"
+        WindowStartupLocation="CenterScreen"
+        Icon="C:\Users\caden\OneDrive\Documents\Pictures\cutecat.ico">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="240"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Border Grid.Column="0" Background="{StaticResource SidebarGradient}">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <Border Grid.Row="0" Padding="16" BorderBrush="{StaticResource BorderBrush}" BorderThickness="0,0,0,1">
+                    <StackPanel>
+                        <TextBlock Text="PNASystems" FontSize="18" FontWeight="Bold" Foreground="{StaticResource AccentRed}"/>
+                        <TextBlock Text="Multi-Tool" FontSize="14" Foreground="{StaticResource TextSecondaryBrush}" Margin="0,2,0,0"/>
+                        <TextBlock Text="v1.0.0" FontSize="11" Foreground="{StaticResource AccentBlue}" Margin="0,4,0,0"/>
+                    </StackPanel>
+                </Border>
+
+                <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+                    <StackPanel x:Name="SidebarMenu">
+                        <TextBlock Text="MAIN TOOLS" FontSize="11" Foreground="{StaticResource AccentPurple}" Margin="16,16,16,8" FontWeight="Bold"/>
+
+                        <Button x:Name="NavBase64" Content="▪ Base64 Encode/Decode" Style="{StaticResource SidebarButtonStyle}" Tag="Base64" Click="NavButton_Click"/>
+                        <Button x:Name="NavHash" Content="▪ Hash Generator" Style="{StaticResource SidebarButtonStyle}" Tag="Hash" Click="NavButton_Click"/>
+                        <Button x:Name="NavGuid" Content="▪ UUID / GUID Generator" Style="{StaticResource SidebarButtonStyle}" Tag="Guid" Click="NavButton_Click"/>
+                        <Button x:Name="NavPassword" Content="▪ Password Generator" Style="{StaticResource SidebarButtonStyle}" Tag="Password" Click="NavButton_Click"/>
+                        <Button x:Name="NavNumberBase" Content="▪ Number Base Converter" Style="{StaticResource SidebarButtonStyle}" Tag="NumberBase" Click="NavButton_Click"/>
+                        <Button x:Name="NavUrl" Content="▪ URL Encode/Decode" Style="{StaticResource SidebarButtonStyle}" Tag="Url" Click="NavButton_Click"/>
+                        <Button x:Name="NavHtml" Content="▪ HTML Encode/Decode" Style="{StaticResource SidebarButtonStyle}" Tag="Html" Click="NavButton_Click"/>
+                        <Button x:Name="NavJson" Content="▪ JSON Formatter" Style="{StaticResource SidebarButtonStyle}" Tag="Json" Click="NavButton_Click"/>
+                        <Button x:Name="NavJwt" Content="▪ JWT Decoder" Style="{StaticResource SidebarButtonStyle}" Tag="Jwt" Click="NavButton_Click"/>
+                        <Button x:Name="NavRegex" Content="▪ Regex Tester" Style="{StaticResource SidebarButtonStyle}" Tag="Regex" Click="NavButton_Click"/>
+                        <Button x:Name="NavTextDiff" Content="▪ Text Diff" Style="{StaticResource SidebarButtonStyle}" Tag="TextDiff" Click="NavButton_Click"/>
+                        <Button x:Name="NavCaseConverter" Content="▪ Case Converter" Style="{StaticResource SidebarButtonStyle}" Tag="CaseConverter" Click="NavButton_Click"/>
+                        <Button x:Name="NavStringReverse" Content="▪ String Reversal" Style="{StaticResource SidebarButtonStyle}" Tag="StringReverse" Click="NavButton_Click"/>
+                        <Button x:Name="NavLoremIpsum" Content="▪ Lorem Ipsum" Style="{StaticResource SidebarButtonStyle}" Tag="LoremIpsum" Click="NavButton_Click"/>
+
+                        <TextBlock Text="EXTRA TOOLS" FontSize="11" Foreground="{StaticResource AccentBlue}" Margin="16,16,16,8" FontWeight="Bold"/>
+
+                        <Button x:Name="NavUnixTime" Content="▪ UNIX Timestamp" Style="{StaticResource SidebarButtonStyle}" Tag="UnixTimestamp" Click="NavButton_Click"/>
+                        <Button x:Name="NavColorConv" Content="▪ Color Converter" Style="{StaticResource SidebarButtonStyle}" Tag="ColorConverter" Click="NavButton_Click"/>
+                        <Button x:Name="NavFileChecksum" Content="▪ File Checksum" Style="{StaticResource SidebarButtonStyle}" Tag="FileChecksum" Click="NavButton_Click"/>
+                    </StackPanel>
+                </ScrollViewer>
+
+                <Border Grid.Row="2" Padding="12" BorderBrush="{StaticResource BorderBrush}" BorderThickness="0,1,0,0">
+                    <StackPanel>
+                        <Button x:Name="CheckUpdateButton" Content="Check for Updates" Style="{StaticResource PrimaryButtonStyle}" Click="CheckUpdateButton_Click"/>
+                        <TextBlock x:Name="UpdateStatusText" Text="" FontSize="11" Foreground="{StaticResource TextSecondaryBrush}" Margin="0,8,0,0" TextWrapping="Wrap"/>
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </Border>
+
+        <Border Grid.Column="1" Background="#CC0F0F23" Padding="24">
+            <ScrollViewer x:Name="ContentScrollViewer" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+                <ContentControl x:Name="MainContent" HorizontalContentAlignment="Stretch"/>
+            </ScrollViewer>
+        </Border>
+    </Grid>
+</Window>

@@ -1,0 +1,57 @@
+<UserControl x:Class="PNASystems_MutliTool.Tools.NumberBaseTool"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <StackPanel Margin="0,0,0,16">
+        <TextBlock Text="Number Base Converter" FontSize="22" FontWeight="Bold" Foreground="{StaticResource AccentRed}" Margin="0,0,0,16"/>
+
+        <TextBlock Text="Input Number" Margin="0,0,0,4"/>
+        <TextBox x:Name="InputTextBox" Style="{StaticResource DarkTextBoxStyle}" Height="36"/>
+
+        <StackPanel Orientation="Horizontal" Margin="0,12,0,12">
+            <StackPanel>
+                <TextBlock Text="From Base" Margin="0,0,0,4"/>
+                <ComboBox x:Name="FromBaseCombo" Style="{StaticResource DarkComboBoxStyle}" Width="120" SelectedIndex="2">
+                    <ComboBoxItem Content="Binary (2)"/>
+                    <ComboBoxItem Content="Octal (8)"/>
+                    <ComboBoxItem Content="Decimal (10)"/>
+                    <ComboBoxItem Content="Hexadecimal (16)"/>
+                </ComboBox>
+            </StackPanel>
+            <StackPanel Margin="24,0,0,0">
+                <TextBlock Text="To Base" Margin="0,0,0,4"/>
+                <ComboBox x:Name="ToBaseCombo" Style="{StaticResource DarkComboBoxStyle}" Width="120" SelectedIndex="0">
+                    <ComboBoxItem Content="Binary (2)"/>
+                    <ComboBoxItem Content="Octal (8)"/>
+                    <ComboBoxItem Content="Decimal (10)"/>
+                    <ComboBoxItem Content="Hexadecimal (16)"/>
+                </ComboBox>
+            </StackPanel>
+            <Button Content="Convert" Style="{StaticResource PrimaryButtonStyle}" Width="100" Margin="24,16,0,0" Click="ConvertButton_Click"/>
+        </StackPanel>
+
+        <TextBlock Text="Result" Margin="0,0,0,4"/>
+        <TextBox x:Name="OutputTextBox" Style="{StaticResource DarkTextBoxStyle}" Height="36" IsReadOnly="True"/>
+
+        <Border Background="{StaticResource SurfaceBrush}" CornerRadius="4" Padding="12" Margin="0,16,0,0">
+            <StackPanel>
+                <TextBlock Text="Random Number Generator" FontSize="16" FontWeight="Bold" Foreground="{StaticResource AccentBlue}" Margin="0,0,0,12"/>
+                <StackPanel Orientation="Horizontal">
+                    <StackPanel>
+                        <TextBlock Text="Min" Margin="0,0,0,4"/>
+                        <TextBox x:Name="RandomMinTextBox" Style="{StaticResource DarkTextBoxStyle}" Width="120" Text="1"/>
+                    </StackPanel>
+                    <StackPanel Margin="12,0,0,0">
+                        <TextBlock Text="Max" Margin="0,0,0,4"/>
+                        <TextBox x:Name="RandomMaxTextBox" Style="{StaticResource DarkTextBoxStyle}" Width="120" Text="100"/>
+                    </StackPanel>
+                    <StackPanel Margin="12,0,0,0">
+                        <TextBlock Text="Count" Margin="0,0,0,4"/>
+                        <TextBox x:Name="RandomCountTextBox" Style="{StaticResource DarkTextBoxStyle}" Width="60" Text="1"/>
+                    </StackPanel>
+                    <Button Content="Generate" Style="{StaticResource PrimaryButtonStyle}" Width="100" Margin="12,16,0,0" Click="RandomButton_Click"/>
+                </StackPanel>
+                <TextBox x:Name="RandomOutputTextBox" Style="{StaticResource DarkTextBoxStyle}" Height="80" Margin="0,12,0,0" IsReadOnly="True"/>
+            </StackPanel>
+        </Border>
+    </StackPanel>
+</UserControl>
