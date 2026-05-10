@@ -7,8 +7,7 @@
         Title="PNASystems Multi-Tool"
         Height="768" Width="1200"
         MinHeight="600" MinWidth="900"
-        WindowStartupLocation="CenterScreen"
-        Icon="C:\Users\caden\OneDrive\Documents\Pictures\cutecat.ico">
+        WindowStartupLocation="CenterScreen">
     <Grid>
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="240"/>
@@ -25,15 +24,15 @@
 
                 <Border Grid.Row="0" Padding="16" BorderBrush="{StaticResource BorderBrush}" BorderThickness="0,0,0,1">
                     <StackPanel>
-                        <TextBlock Text="PNASystems" FontSize="18" FontWeight="Bold" Foreground="{StaticResource AccentRed}"/>
+                        <TextBlock Text="PNASystems" FontSize="18" FontWeight="Bold" Foreground="{StaticResource AccentRedBrush}"/>
                         <TextBlock Text="Multi-Tool" FontSize="14" Foreground="{StaticResource TextSecondaryBrush}" Margin="0,2,0,0"/>
-                        <TextBlock Text="v1.0.0" FontSize="11" Foreground="{StaticResource AccentBlue}" Margin="0,4,0,0"/>
+                        <TextBlock Text="v1.0.0" FontSize="11" Foreground="{StaticResource AccentBlueBrush}" Margin="0,4,0,0"/>
                     </StackPanel>
                 </Border>
 
                 <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
                     <StackPanel x:Name="SidebarMenu">
-                        <TextBlock Text="MAIN TOOLS" FontSize="11" Foreground="{StaticResource AccentPurple}" Margin="16,16,16,8" FontWeight="Bold"/>
+                        <TextBlock Text="MAIN TOOLS" FontSize="11" Foreground="{StaticResource AccentPurpleBrush}" Margin="16,16,16,8" FontWeight="Bold"/>
 
                         <Button x:Name="NavBase64" Content="▪ Base64 Encode/Decode" Style="{StaticResource SidebarButtonStyle}" Tag="Base64" Click="NavButton_Click"/>
                         <Button x:Name="NavHash" Content="▪ Hash Generator" Style="{StaticResource SidebarButtonStyle}" Tag="Hash" Click="NavButton_Click"/>
@@ -50,7 +49,7 @@
                         <Button x:Name="NavStringReverse" Content="▪ String Reversal" Style="{StaticResource SidebarButtonStyle}" Tag="StringReverse" Click="NavButton_Click"/>
                         <Button x:Name="NavLoremIpsum" Content="▪ Lorem Ipsum" Style="{StaticResource SidebarButtonStyle}" Tag="LoremIpsum" Click="NavButton_Click"/>
 
-                        <TextBlock Text="EXTRA TOOLS" FontSize="11" Foreground="{StaticResource AccentBlue}" Margin="16,16,16,8" FontWeight="Bold"/>
+                        <TextBlock Text="EXTRA TOOLS" FontSize="11" Foreground="{StaticResource AccentBlueBrush}" Margin="16,16,16,8" FontWeight="Bold"/>
 
                         <Button x:Name="NavUnixTime" Content="▪ UNIX Timestamp" Style="{StaticResource SidebarButtonStyle}" Tag="UnixTimestamp" Click="NavButton_Click"/>
                         <Button x:Name="NavColorConv" Content="▪ Color Converter" Style="{StaticResource SidebarButtonStyle}" Tag="ColorConverter" Click="NavButton_Click"/>

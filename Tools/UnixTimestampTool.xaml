@@ -2,11 +2,11 @@
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
     <StackPanel Margin="0,0,0,16">
-        <TextBlock Text="UNIX Timestamp Converter" FontSize="22" FontWeight="Bold" Foreground="{StaticResource AccentRed}" Margin="0,0,0,16"/>
+        <TextBlock Text="UNIX Timestamp Converter" FontSize="22" FontWeight="Bold" Foreground="{StaticResource AccentRedBrush}" Margin="0,0,0,16"/>
 
         <Border Background="{StaticResource SurfaceBrush}" CornerRadius="4" Padding="16" Margin="0,0,0,16">
             <StackPanel>
-                <TextBlock Text="Current UNIX Timestamp" FontWeight="Bold" Foreground="{StaticResource AccentBlue}" Margin="0,0,0,8"/>
+                <TextBlock Text="Current UNIX Timestamp" FontWeight="Bold" Foreground="{StaticResource AccentBlueBrush}" Margin="0,0,0,8"/>
                 <StackPanel Orientation="Horizontal">
                     <TextBox x:Name="CurrentTimestampBox" Style="{StaticResource DarkTextBoxStyle}" Width="200" IsReadOnly="True"/>
                     <Button Content="Refresh" Style="{StaticResource PrimaryButtonStyle}" Width="100" Margin="12,0,0,0" Click="RefreshButton_Click"/>
@@ -18,7 +18,7 @@
 
         <Border Background="{StaticResource SurfaceBrush}" CornerRadius="4" Padding="16" Margin="0,0,0,16">
             <StackPanel>
-                <TextBlock Text="Timestamp → Date" FontWeight="Bold" Foreground="{StaticResource AccentBlue}" Margin="0,0,0,8"/>
+                <TextBlock Text="Timestamp → Date" FontWeight="Bold" Foreground="{StaticResource AccentBlueBrush}" Margin="0,0,0,8"/>
                 <StackPanel Orientation="Horizontal">
                     <TextBox x:Name="TimestampInputBox" Style="{StaticResource DarkTextBoxStyle}" Width="200"/>
                     <Button Content="Convert to Date" Style="{StaticResource PrimaryButtonStyle}" Width="140" Margin="12,0,0,0" Click="TimestampToDateButton_Click"/>
@@ -29,7 +29,7 @@
 
         <Border Background="{StaticResource SurfaceBrush}" CornerRadius="4" Padding="16">
             <StackPanel>
-                <TextBlock Text="Date → Timestamp" FontWeight="Bold" Foreground="{StaticResource AccentBlue}" Margin="0,0,0,8"/>
+                <TextBlock Text="Date → Timestamp" FontWeight="Bold" Foreground="{StaticResource AccentBlueBrush}" Margin="0,0,0,8"/>
                 <StackPanel Orientation="Horizontal">
                     <DatePicker x:Name="DatePickerControl" Background="{StaticResource DarkSurface}" Foreground="{StaticResource TextPrimaryBrush}" Width="200"/>
                     <TextBox x:Name="TimeInputBox" Style="{StaticResource DarkTextBoxStyle}" Width="100" Text="00:00:00" Margin="12,0,0,0"/>

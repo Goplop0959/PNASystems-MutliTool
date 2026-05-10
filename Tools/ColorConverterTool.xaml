@@ -2,11 +2,11 @@
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
     <StackPanel Margin="0,0,0,16">
-        <TextBlock Text="Color Converter" FontSize="22" FontWeight="Bold" Foreground="{StaticResource AccentRed}" Margin="0,0,0,16"/>
+        <TextBlock Text="Color Converter" FontSize="22" FontWeight="Bold" Foreground="{StaticResource AccentRedBrush}" Margin="0,0,0,16"/>
 
         <Border Background="{StaticResource SurfaceBrush}" CornerRadius="4" Padding="16" Margin="0,0,0,16">
             <StackPanel>
-                <TextBlock Text="HEX → RGB" FontWeight="Bold" Foreground="{StaticResource AccentBlue}" Margin="0,0,0,8"/>
+                <TextBlock Text="HEX → RGB" FontWeight="Bold" Foreground="{StaticResource AccentBlueBrush}" Margin="0,0,0,8"/>
                 <StackPanel Orientation="Horizontal">
                     <TextBox x:Name="HexInputBox" Style="{StaticResource DarkTextBoxStyle}" Width="160"/>
                     <Button Content="Convert to RGB" Style="{StaticResource PrimaryButtonStyle}" Width="140" Margin="12,0,0,0" Click="HexToRgbButton_Click"/>
@@ -17,7 +17,7 @@
 
         <Border Background="{StaticResource SurfaceBrush}" CornerRadius="4" Padding="16" Margin="0,0,0,16">
             <StackPanel>
-                <TextBlock Text="RGB → HEX" FontWeight="Bold" Foreground="{StaticResource AccentBlue}" Margin="0,0,0,8"/>
+                <TextBlock Text="RGB → HEX" FontWeight="Bold" Foreground="{StaticResource AccentBlueBrush}" Margin="0,0,0,8"/>
                 <StackPanel Orientation="Horizontal">
                     <TextBox x:Name="RInput" Style="{StaticResource DarkTextBoxStyle}" Width="60"/>
                     <TextBlock Text="R" VerticalAlignment="Center" Margin="4,0"/>
@@ -33,7 +33,7 @@
 
         <Border Background="{StaticResource SurfaceBrush}" CornerRadius="4" Padding="16">
             <StackPanel>
-                <TextBlock Text="Color Preview" FontWeight="Bold" Foreground="{StaticResource AccentBlue}" Margin="0,0,0,8"/>
+                <TextBlock Text="Color Preview" FontWeight="Bold" Foreground="{StaticResource AccentBlueBrush}" Margin="0,0,0,8"/>
                 <Border x:Name="ColorPreviewBorder" Height="80" CornerRadius="8" BorderBrush="{StaticResource BorderBrush}" BorderThickness="1" Background="#FF0000"/>
                 <TextBlock x:Name="ColorInfoText" Text="Enter a color above to see preview" Margin="0,8,0,0" Foreground="{StaticResource TextSecondaryBrush}"/>
             </StackPanel>
