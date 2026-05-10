@@ -1,4 +1,4 @@
-﻿using System.Windows;
+using System.Windows;
 using System.Windows.Controls;
 using PNASystems_MutliTool.Services;
 using PNASystems_MutliTool.Tools;
@@ -25,35 +25,49 @@ public partial class MainWindow : Window
 
     private void NavigateTo(string toolTag)
     {
-        UserControl? control = toolTag switch
+        try
         {
-            "Base64" => new Base64Tool(),
-            "Hash" => new HashTool(),
-            "Guid" => new GuidTool(),
-            "Password" => new PasswordTool(),
-            "NumberBase" => new NumberBaseTool(),
-            "Url" => new UrlTool(),
-            "Html" => new HtmlTool(),
-            "Json" => new JsonTool(),
-            "Jwt" => new JwtTool(),
-            "Regex" => new RegexTool(),
-            "TextDiff" => new TextDiffTool(),
-            "CaseConverter" => new CaseTool(),
-            "StringReverse" => new StringReverseTool(),
-            "LoremIpsum" => new LoremIpsumTool(),
-            "UnixTimestamp" => new UnixTimestampTool(),
-            "ColorConverter" => new ColorConverterTool(),
-            "FileChecksum" => new FileChecksumTool(),
-            _ => null
-        };
-
-        if (control != null)
-        {
-            MainContent.Content = control;
-            if (ContentScrollViewer != null)
+            UserControl? control = toolTag switch
             {
-                ContentScrollViewer.ScrollToTop();
+                "Base64" => new Base64Tool(),
+                "Hash" => new HashTool(),
+                "Guid" => new GuidTool(),
+                "Password" => new PasswordTool(),
+                "NumberBase" => new NumberBaseTool(),
+                "Url" => new UrlTool(),
+                "Html" => new HtmlTool(),
+                "Json" => new JsonTool(),
+                "Jwt" => new JwtTool(),
+                "Regex" => new RegexTool(),
+                "TextDiff" => new TextDiffTool(),
+                "CaseConverter" => new CaseTool(),
+                "StringReverse" => new StringReverseTool(),
+                "LoremIpsum" => new LoremIpsumTool(),
+                "UnixTimestamp" => new UnixTimestampTool(),
+                "ColorConverter" => new ColorConverterTool(),
+                "FileChecksum" => new FileChecksumTool(),
+                "AdvancedEncoding" => new AdvancedEncodingTool(),
+                "AesEncryption" => new AesEncryptionTool(),
+                "Fernet" => new FernetTool(),
+                "FileEncryption" => new FileEncryptionTool(),
+                "SciNotation" => new SciNotationTool(),
+                "DataSize" => new DataSizeTool(),
+                "MediaPlayer" => new MediaPlayerTool(),
+                _ => null
+            };
+
+            if (control != null)
+            {
+                MainContent.Content = control;
+                if (ContentScrollViewer != null)
+                {
+                    ContentScrollViewer.ScrollToTop();
+                }
             }
+        }
+        catch (Exception ex)
+        {
+            MessageBox.Show($"Tool error: {ex.Message}\n\n{ex.GetType().Name}\n\n{ex.InnerException?.Message}", "Error");
         }
     }
 

@@ -54,6 +54,22 @@
                         <Button x:Name="NavUnixTime" Content="▪ UNIX Timestamp" Style="{StaticResource SidebarButtonStyle}" Tag="UnixTimestamp" Click="NavButton_Click"/>
                         <Button x:Name="NavColorConv" Content="▪ Color Converter" Style="{StaticResource SidebarButtonStyle}" Tag="ColorConverter" Click="NavButton_Click"/>
                         <Button x:Name="NavFileChecksum" Content="▪ File Checksum" Style="{StaticResource SidebarButtonStyle}" Tag="FileChecksum" Click="NavButton_Click"/>
+
+                        <TextBlock Text="ENCRYPTION TOOLS" FontSize="11" Foreground="{StaticResource AccentRedBrush}" Margin="16,16,16,8" FontWeight="Bold"/>
+
+                        <Button x:Name="NavAesEncryption" Content="▪ AES Encryption" Style="{StaticResource SidebarButtonStyle}" Tag="AesEncryption" Click="NavButton_Click"/>
+                        <Button x:Name="NavFernet" Content="▪ Fernet Token" Style="{StaticResource SidebarButtonStyle}" Tag="Fernet" Click="NavButton_Click"/>
+                        <Button x:Name="NavFileEncryption" Content="▪ File Encryption" Style="{StaticResource SidebarButtonStyle}" Tag="FileEncryption" Click="NavButton_Click"/>
+
+                        <TextBlock Text="CONVERTERS" FontSize="11" Foreground="{StaticResource AccentPurpleBrush}" Margin="16,16,16,8" FontWeight="Bold"/>
+
+                        <Button x:Name="NavAdvancedEncoding" Content="▪ Base16/32/64/85" Style="{StaticResource SidebarButtonStyle}" Tag="AdvancedEncoding" Click="NavButton_Click"/>
+                        <Button x:Name="NavSciNotation" Content="▪ Scientific Notation" Style="{StaticResource SidebarButtonStyle}" Tag="SciNotation" Click="NavButton_Click"/>
+                        <Button x:Name="NavDataSize" Content="▪ Data Size Converter" Style="{StaticResource SidebarButtonStyle}" Tag="DataSize" Click="NavButton_Click"/>
+
+                        <TextBlock Text="MEDIA" FontSize="11" Foreground="{StaticResource AccentBlueBrush}" Margin="16,16,16,8" FontWeight="Bold"/>
+
+                        <Button x:Name="NavMediaPlayer" Content="▪ Media Player" Style="{StaticResource SidebarButtonStyle}" Tag="MediaPlayer" Click="NavButton_Click"/>
                     </StackPanel>
                 </ScrollViewer>
 

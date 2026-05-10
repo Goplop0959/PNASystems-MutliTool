@@ -17,7 +17,7 @@
 
 ## Overview
 
-PNASystems Multi-Tool is a modern, dark-themed Windows desktop application built with .NET 8 / WPF that provides 17 essential developer tools in one sleek package. From encoding and hashing to JSON formatting and password generation, it's designed to simplify everyday development tasks.
+PNASystems Multi-Tool is a modern, dark-themed Windows desktop application built with .NET 8 / WPF that provides 24 essential developer tools in one sleek package. From encoding and hashing to JSON formatting, encryption, and media playback, it's designed to simplify everyday development tasks.
 
 ---
 
@@ -49,6 +49,28 @@ PNASystems Multi-Tool is a modern, dark-themed Windows desktop application built
 | **UNIX Timestamp Converter** | Convert between UNIX timestamps and human-readable dates |
 | **Color Converter** | Convert between HEX and RGB color formats with live preview |
 | **File Checksum Calculator** | Compute MD5, SHA-1, SHA-256, and SHA-512 checksums of any file |
+
+### Encryption Tools (3)
+
+| Tool | Description |
+|------|-------------|
+| **AES Encryption** | Encrypt/decrypt text with AES-256, generate keys, PBKDF2 key derivation |
+| **Fernet Token** | Generate and validate Fernet tokens (AES-128-CBC + HMAC-SHA256) |
+| **File Encryption** | Encrypt/decrypt files with AES-256 + PBKDF2, self-contained format |
+
+### Converters (3)
+
+| Tool | Description |
+|------|-------------|
+| **Base16/32/64/85** | Encode and decode between multiple base encodings |
+| **Scientific Notation** | Convert between scientific notation and full decimal numbers |
+| **Data Size Converter** | Convert between 18 data size units from bits to yottabytes |
+
+### Media (1)
+
+| Tool | Description |
+|------|-------------|
+| **Media Player** | Play video/audio with play/pause/stop, rewind/fast-forward, volume, speed, and pitch controls |
 
 ### Additional Features
 

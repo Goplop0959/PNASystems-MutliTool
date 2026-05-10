@@ -2,34 +2,34 @@
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
     <StackPanel Margin="0,0,0,16">
-        <TextBlock Text="JWT Decoder" FontSize="22" FontWeight="Bold" Foreground="{StaticResource AccentRedBrush}" Margin="0,0,0,16"/>
+        <TextBlock Text="JWT Decoder" FontSize="22" FontWeight="Bold" Foreground="{DynamicResource AccentRedBrush}" Margin="0,0,0,16"/>
 
         <TextBlock Text="JWT Token" Margin="0,0,0,4"/>
-        <TextBox x:Name="InputTextBox" Style="{StaticResource DarkTextBoxStyle}" Height="60" AcceptsReturn="False" TextWrapping="NoWrap"/>
+        <TextBox x:Name="InputTextBox" Style="{DynamicResource DarkTextBoxStyle}" Height="60" AcceptsReturn="False" TextWrapping="NoWrap"/>
 
         <StackPanel Orientation="Horizontal" Margin="0,12,0,12">
-            <Button Content="Decode JWT" Style="{StaticResource PrimaryButtonStyle}" Width="120" Click="DecodeButton_Click"/>
-            <Button Content="Clear" Style="{StaticResource PrimaryButtonStyle}" Width="80" Margin="12,0,0,0" Click="ClearButton_Click"/>
+            <Button Content="Decode JWT" Style="{DynamicResource PrimaryButtonStyle}" Width="120" Click="DecodeButton_Click"/>
+            <Button Content="Clear" Style="{DynamicResource PrimaryButtonStyle}" Width="80" Margin="12,0,0,0" Click="ClearButton_Click"/>
         </StackPanel>
 
-        <Border Background="{StaticResource SurfaceBrush}" CornerRadius="4" Padding="12" Margin="0,0,0,12">
+        <Border Background="{DynamicResource SurfaceBrush}" CornerRadius="4" Padding="12" Margin="0,0,0,12">
             <StackPanel>
-                <TextBlock Text="Header" FontWeight="Bold" Foreground="{StaticResource AccentBlueBrush}" Margin="0,0,0,8"/>
-                <TextBox x:Name="HeaderTextBox" Style="{StaticResource DarkTextBoxStyle}" Height="100" AcceptsReturn="True" TextWrapping="NoWrap" IsReadOnly="True"/>
+                <TextBlock Text="Header" FontWeight="Bold" Foreground="{DynamicResource AccentBlueBrush}" Margin="0,0,0,8"/>
+                <TextBox x:Name="HeaderTextBox" Style="{DynamicResource DarkTextBoxStyle}" Height="100" AcceptsReturn="True" TextWrapping="NoWrap" IsReadOnly="True"/>
             </StackPanel>
         </Border>
 
-        <Border Background="{StaticResource SurfaceBrush}" CornerRadius="4" Padding="12" Margin="0,0,0,12">
+        <Border Background="{DynamicResource SurfaceBrush}" CornerRadius="4" Padding="12" Margin="0,0,0,12">
             <StackPanel>
-                <TextBlock Text="Payload" FontWeight="Bold" Foreground="{StaticResource AccentPurpleBrush}" Margin="0,0,0,8"/>
-                <TextBox x:Name="PayloadTextBox" Style="{StaticResource DarkTextBoxStyle}" Height="150" AcceptsReturn="True" TextWrapping="NoWrap" IsReadOnly="True"/>
+                <TextBlock Text="Payload" FontWeight="Bold" Foreground="{DynamicResource AccentPurpleBrush}" Margin="0,0,0,8"/>
+                <TextBox x:Name="PayloadTextBox" Style="{DynamicResource DarkTextBoxStyle}" Height="150" AcceptsReturn="True" TextWrapping="NoWrap" IsReadOnly="True"/>
             </StackPanel>
         </Border>
 
-        <Border Background="{StaticResource SurfaceBrush}" CornerRadius="4" Padding="12">
+        <Border Background="{DynamicResource SurfaceBrush}" CornerRadius="4" Padding="12">
             <StackPanel>
-                <TextBlock Text="Signature" FontWeight="Bold" Foreground="{StaticResource AccentRedBrush}" Margin="0,0,0,8"/>
-                <TextBox x:Name="SignatureTextBox" Style="{StaticResource DarkTextBoxStyle}" Height="40" IsReadOnly="True"/>
+                <TextBlock Text="Signature" FontWeight="Bold" Foreground="{DynamicResource AccentRedBrush}" Margin="0,0,0,8"/>
+                <TextBox x:Name="SignatureTextBox" Style="{DynamicResource DarkTextBoxStyle}" Height="40" IsReadOnly="True"/>
             </StackPanel>
         </Border>
     </StackPanel>
