@@ -2,6 +2,7 @@
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
 
     <SolidColorBrush x:Key="DarkSurface">#1A1A2E</SolidColorBrush>
+    <SolidColorBrush x:Key="SurfaceBrush">#1A1A2E</SolidColorBrush>
     <SolidColorBrush x:Key="DarkBackground">#0F0F23</SolidColorBrush>
     <SolidColorBrush x:Key="AccentRedBrush">#E63946</SolidColorBrush>
     <SolidColorBrush x:Key="AccentBlueBrush">#457B9D</SolidColorBrush>
